@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода в городах Сербии</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Погода в городах Сербии</h1>
+      <p class="subtitle">Выберите город, чтобы посмотреть актуальные погодные данные.</p>
+    </header>
+    <section class="panel">
+      <div class="section-heading">
+        <h2>Доступные города</h2>
+        <span id="city-count" class="count">Загрузка списка…</span>
+      </div>
+      <p id="city-status" class="status" role="status">Загрузка...</p>
+      <div id="city-list" class="city-grid"></div>
+    </section>
+    <section class="panel weather-panel">
+      <div class="section-heading">
+        <div>
+          <h2 id="weather-title">Погода для выбранного города</h2>
+        </div>
+      </div>
+      <p id="weather-status" class="status" role="status">Выберите город.</p>
+      <div id="weather-result" class="weather-result"></div>
+    </section>
+  </main>
+</body>
+</html>

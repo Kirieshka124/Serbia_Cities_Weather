@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Белград",
+    "country": "Сербия",
+    "latitude": 44.7866,
+    "longitude": 20.4489
+  },
+  {
+    "id": 2,
+    "name": "Нови-Сад",
+    "country": "Сербия",
+    "latitude": 45.2671,
+    "longitude": 19.8335
+  },
+  {
+    "id": 3,
+    "name": "Ниш",
+    "country": "Сербия",
+    "latitude": 43.3209,
+    "longitude": 21.8958
+  },
+  {
+    "id": 4,
+    "name": "Крагуевац",
+    "country": "Сербия",
+    "latitude": 44.0128,
+    "longitude": 20.9114
+  },
+  {
+    "id": 5,
+    "name": "Суботица",
+    "country": "Сербия",
+    "latitude": 46.1,
+    "longitude": 19.665
+  },
+  {
+    "id": 6,
+    "name": "Зренянин",
+    "country": "Сербия",
+    "latitude": 45.3836,
+    "longitude": 20.3819
+  }
+]
